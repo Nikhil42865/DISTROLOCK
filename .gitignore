@@ -1,0 +1,28 @@
+# ---- Go Compiler Outputs ----
+# These are the actual runnable app files compiled by Go. They are huge and built uniquely for your machine.
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+distrolock
+
+# ---- Operating System Files ----
+# Hidden files your computer makes to remember folder layouts
+.DS_Store
+Thumbs.db
+
+# ---- IDEs and Code Editors ----
+# Settings files made by VS Code or GoLand unique to your layout
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ---- Database Backups / Temporary Dumps ----
+# If Redis saves a snapshot of your database locally, don't upload it
+*.rdb
+*.aof
